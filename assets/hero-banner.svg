@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Hyrulle — Sistem Mimarisi, Etkileşimli 3D ve Harita Motorları, Evren Tasarımı">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b14"/>
+      <stop offset="52%" stop-color="#0b1628"/>
+      <stop offset="100%" stop-color="#090d18"/>
+    </linearGradient>
+
+    <linearGradient id="heroBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c89d42" stop-opacity="0.55"/>
+      <stop offset="48%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e67e88" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8d482"/>
+      <stop offset="55%" stop-color="#f5e7a8"/>
+      <stop offset="100%" stop-color="#d4b054"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowGold" cx="82%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#e8d482" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#c89d42" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#c89d42" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRose" cx="88%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#e67e88" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#e67e88" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5e7a8" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#67d4ea" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#67d4ea" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#94a3b8" fill-opacity="0.11"/>
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect x="4" y="4" width="892" height="292" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Base Surface -->
+    <rect x="4" y="4" width="892" height="292" rx="24" fill="url(#heroBg)"/>
+    <rect x="4" y="4" width="892" height="292" rx="24" fill="url(#dotGrid)"/>
+    <rect x="4" y="4" width="892" height="292" rx="24" fill="url(#glowCyan)"/>
+    <rect x="4" y="4" width="892" height="292" rx="24" fill="url(#glowGold)"/>
+    <rect x="4" y="4" width="892" height="292" rx="24" fill="url(#glowRose)"/>
+
+    <!-- Subtle decorative arc hairline on top-left -->
+    <path d="M 4 210 Q 170 250 380 296" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    <path d="M 4 170 Q 220 230 520 296" fill="none" stroke="#e8d482" stroke-opacity="0.05" stroke-width="1"/>
+
+    <!-- Right Emblem: Animated 10-Ring Celestial Astrolabe / Systems Core -->
+    <g transform="translate(744, 144)">
+      <circle r="118" fill="url(#coreGlow)"/>
+
+      <!-- Crosshair axes -->
+      <line x1="-116" y1="0" x2="116" y2="0" stroke="#e8d482" stroke-opacity="0.10" stroke-width="0.9"/>
+      <line x1="0" y1="-116" x2="0" y2="116" stroke="#e8d482" stroke-opacity="0.10" stroke-width="0.9"/>
+      <line x1="-82" y1="-82" x2="82" y2="82" stroke="#67d4ea" stroke-opacity="0.08" stroke-width="0.7" stroke-dasharray="3 5"/>
+      <line x1="82" y1="-82" x2="-82" y2="82" stroke="#67d4ea" stroke-opacity="0.08" stroke-width="0.7" stroke-dasharray="3 5"/>
+
+      <!-- 10 Concentric Rings -->
+      <circle r="108" fill="none" stroke="#e8d482" stroke-opacity="0.22" stroke-width="1"/>
+      <circle r="98" fill="none" stroke="#67d4ea" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="2 6"/>
+      <circle r="88" fill="none" stroke="#e8d482" stroke-opacity="0.16" stroke-width="0.8"/>
+      <circle r="78" fill="none" stroke="#e67e88" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="14 8"/>
+      <circle r="68" fill="none" stroke="#67d4ea" stroke-opacity="0.26" stroke-width="1"/>
+      <circle r="58" fill="none" stroke="#e8d482" stroke-opacity="0.24" stroke-width="0.9" stroke-dasharray="6 6"/>
+      <circle r="48" fill="none" stroke="#94a3b8" stroke-opacity="0.20" stroke-width="0.8"/>
+      <circle r="38" fill="none" stroke="#e8d482" stroke-opacity="0.34" stroke-width="1.1"/>
+      <circle r="28" fill="none" stroke="#67d4ea" stroke-opacity="0.36" stroke-width="1"/>
+      <circle r="18" fill="none" stroke="#f5e7a8" stroke-opacity="0.45" stroke-width="1"/>
+
+      <!-- Outer rotating orbital ring + nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="54s" repeatCount="indefinite"/>
+        <circle r="108" fill="none" stroke="#e8d482" stroke-opacity="0.42" stroke-width="1.3" stroke-dasharray="18 22 4 14"/>
+        <!-- Cardinal compass ticks -->
+        <line x1="0" y1="-114" x2="0" y2="-102" stroke="#f5e7a8" stroke-opacity="0.65" stroke-width="1.4"/>
+        <line x1="0" y1="102" x2="0" y2="114" stroke="#f5e7a8" stroke-opacity="0.65" stroke-width="1.4"/>
+        <line x1="-114" y1="0" x2="-102" y2="0" stroke="#f5e7a8" stroke-opacity="0.65" stroke-width="1.4"/>
+        <line x1="102" y1="0" x2="114" y2="0" stroke="#f5e7a8" stroke-opacity="0.65" stroke-width="1.4"/>
+        <!-- Orbital nodes -->
+        <circle cx="108" cy="0" r="3.4" fill="#f5e7a8"/>
+        <circle cx="-108" cy="0" r="2.6" fill="#67d4ea"/>
+        <circle cx="0" cy="-108" r="2.6" fill="#e67e88"/>
+      </g>
+
+      <!-- Middle counter-rotating dashed ring + nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="36s" repeatCount="indefinite"/>
+        <circle r="68" fill="none" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.3" stroke-dasharray="8 10 22 10"/>
+        <circle cx="0" cy="68" r="3.1" fill="#38bdf8"/>
+        <circle cx="59" cy="-34" r="2.4" fill="#e8d482"/>
+        <circle cx="-59" cy="-34" r="2.2" fill="#e67e88"/>
+      </g>
+
+      <!-- Inner slowly rotating diamond frame -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+        <rect x="-26" y="-26" width="52" height="52" rx="8" transform="rotate(45)" fill="none" stroke="#f5e7a8" stroke-opacity="0.32" stroke-width="1"/>
+        <circle cx="0" cy="-38" r="2.2" fill="#f5e7a8"/>
+        <circle cx="0" cy="38" r="2.2" fill="#67d4ea"/>
+      </g>
+
+      <!-- Glowing central 4-point star / diamond crest -->
+      <path d="M 0 -16 C 1.8 -4 4 -1.8 16 0 C 4 1.8 1.8 4 0 16 C -1.8 4 -4 1.8 -16 0 C -4 -1.8 -1.8 -4 0 -16 Z" fill="#f5e7a8" fill-opacity="0.95">
+        <animate attributeName="opacity" values="0.72;1;0.72" dur="4s" repeatCount="indefinite"/>
+      </path>
+      <circle r="3.2" fill="#060b14"/>
+      <circle r="1.5" fill="#67d4ea"/>
+
+      <!-- Micro label under astrolabe (cleanly above inner bezel at y=286) -->
+      <text x="0" y="130" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="8.5" letter-spacing="1.8">X · RINGS · ATLAS</text>
+    </g>
+
+    <!-- Left Typography -->
+    <!-- Status Capsule -->
+    <rect x="48" y="38" width="332" height="28" rx="14" fill="#0f1d33" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="66" cy="52" r="4" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="66" cy="52" r="7" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1">
+      <animate attributeName="r" values="4;8;4" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="80" y="56" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.05">HYRULLE · SYSTEMS · GRAPHICS · WORLDS</text>
+
+    <!-- Main Title -->
+    <text x="48" y="122" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="2.8">HYRULLE</text>
+
+    <!-- Primary Role Line -->
+    <text x="48" y="156" fill="url(#goldText)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.2" font-weight="600" letter-spacing="0.2">Sistem Mimarisi · Etkileşimli 3D &amp; Harita Motorları · Evren Tasarımı</text>
+
+    <!-- Philosophy Quote -->
+    <text x="48" y="187" fill="#94a3b8" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="12.2" font-style="italic">"500 MB RAM yerine 15 MB yetiyorsa fazlası israftır — çekirdekte sıfır sızıntı, pikselde zanaat."</text>
+
+    <!-- Subtle separator hairline -->
+    <line x1="48" y1="208" x2="598" y2="208" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- 4 Bottom Domain Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="9.8" font-weight="600">
+      <!-- Pill 1: Rust / C++ / Win32 -->
+      <rect x="48" y="224" width="146" height="30" rx="10" fill="#131926" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="62" cy="239" r="3" fill="#f59e0b"/>
+      <text x="71" y="242.5" fill="#fde68a">Rust · C++ · Win32</text>
+
+      <!-- Pill 2: WebGL2 / 60 FPS UI -->
+      <rect x="204" y="224" width="146" height="30" rx="10" fill="#0d1b2d" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="218" cy="239" r="3" fill="#38bdf8"/>
+      <text x="227" y="242.5" fill="#bae6fd">WebGL2 · 60 FPS UI</text>
+
+      <!-- Pill 3: 10 Halkalı Atlas -->
+      <rect x="360" y="224" width="134" height="30" rx="10" fill="#191810" stroke="#e8d482" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="374" cy="239" r="3" fill="#e8d482"/>
+      <text x="383" y="242.5" fill="#f5e7a8">10 Halkalı Atlas</text>
+
+      <!-- Pill 4: Squircle Estetiği -->
+      <rect x="504" y="224" width="134" height="30" rx="10" fill="#1d111b" stroke="#e67e88" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="518" cy="239" r="3" fill="#e67e88"/>
+      <text x="527" y="242.5" fill="#fbcfe8">Squircle Estetiği</text>
+    </g>
+  </g>
+
+  <!-- Double-Bezel Squircle Frame -->
+  <rect x="4" y="4" width="892" height="292" rx="24" fill="none" stroke="url(#heroBorder)" stroke-width="1.5"/>
+  <rect x="14" y="14" width="872" height="272" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+</svg>
