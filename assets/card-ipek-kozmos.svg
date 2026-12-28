@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="236" viewBox="0 0 440 236" role="img" aria-label="İpek Kozmos — 3D WebGL2 ve ASCII Sanat Stüdyosu">
+  <defs>
+    <linearGradient id="silkBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0711"/>
+      <stop offset="56%" stop-color="#180d1e"/>
+      <stop offset="100%" stop-color="#0d0814"/>
+    </linearGradient>
+
+    <linearGradient id="silkBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e67e88" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#f0dd8c" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <radialGradient id="silkGlow" cx="85%" cy="18%" r="54%">
+      <stop offset="0%" stop-color="#e67e88" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#f0dd8c" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b0711" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="silkClip">
+      <rect x="3" y="3" width="434" height="230" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#silkClip)">
+    <!-- Base -->
+    <rect x="3" y="3" width="434" height="230" rx="20" fill="url(#silkBg)"/>
+    <rect x="3" y="3" width="434" height="230" rx="20" fill="url(#silkGlow)"/>
+
+    <!-- Decorative Silk Ribbon / Petal Watermark -->
+    <g transform="translate(384, 62)" opacity="0.20">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="60s" repeatCount="indefinite"/>
+        <ellipse rx="50" ry="18" fill="none" stroke="#f3a6b0" stroke-width="0.9" transform="rotate(0)"/>
+        <ellipse rx="50" ry="18" fill="none" stroke="#f0dd8c" stroke-width="0.9" transform="rotate(45)"/>
+        <ellipse rx="50" ry="18" fill="none" stroke="#e67e88" stroke-width="0.9" transform="rotate(90)"/>
+        <ellipse rx="50" ry="18" fill="none" stroke="#c084fc" stroke-width="0.8" transform="rotate(135)"/>
+      </g>
+      <circle r="7" fill="none" stroke="#f5e7a8" stroke-width="1"/>
+      <circle r="2.6" fill="#f3a6b0"/>
+    </g>
+
+    <!-- Header Row -->
+    <rect x="24" y="21" width="140" height="22" rx="11" fill="#231024" stroke="#e67e88" stroke-opacity="0.42" stroke-width="0.9"/>
+    <circle cx="37" cy="32" r="3" fill="#e67e88">
+      <animate attributeName="opacity" values="0.38;1;0.38" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="46" y="35.5" fill="#fbcfe8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="9.3" font-weight="600" letter-spacing="0.9">3D WEBGL2 STÜDYO</text>
+
+    <text x="414" y="36" text-anchor="end" fill="#f3a6b0" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="10.8" font-weight="600">hyrulle.com.tr ↗</text>
+
+    <!-- Title & Subtitle -->
+    <text x="24" y="75" fill="#f8fafc" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="0.3">İpek Kozmos</text>
+    <text x="24" y="94" fill="#e67e88" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="9.6" font-weight="600" letter-spacing="0.85">PROCEDURAL 3D, SILK &amp; ASCII SCULPTURE ATELIER</text>
+
+    <!-- Description -->
+    <text x="24" y="119" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8">Su aynası yansımalı 11 prosedürel 3D heykel, canlı medya yükleme</text>
+    <text x="24" y="137" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.8">ve gerçek zamanlı İpek, Hibrid, Kaligrafi ve ASCII işleme atölyesi.</text>
+
+    <!-- Metrics Strip -->
+    <rect x="24" y="153" width="392" height="44" rx="10" fill="#08050d" fill-opacity="0.92" stroke="#e67e88" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="122" y1="162" x2="122" y2="188" stroke="#e67e88" stroke-opacity="0.20" stroke-width="1"/>
+    <line x1="220" y1="162" x2="220" y2="188" stroke="#e67e88" stroke-opacity="0.20" stroke-width="1"/>
+    <line x1="318" y1="162" x2="318" y2="188" stroke="#e67e88" stroke-opacity="0.20" stroke-width="1"/>
+
+    <g text-anchor="middle">
+      <text x="73" y="172" fill="#f3a6b0" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="15.5" font-weight="700">11</text>
+      <text x="73" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="8.6" letter-spacing="0.6">3D HEYKEL</text>
+
+      <text x="171" y="172" fill="#f0dd8c" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="15.5" font-weight="700">4</text>
+      <text x="171" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="8.6" letter-spacing="0.6">RENDER MODU</text>
+
+      <text x="269" y="172" fill="#67d4ea" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="14.5" font-weight="700">WebGL2</text>
+      <text x="269" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="8.6" letter-spacing="0.6">GERÇEK ZAMAN</text>
+
+      <text x="367" y="172" fill="#f3a6b0" font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif" font-size="14.5" font-weight="700">HUD</text>
+      <text x="367" y="187" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="8.6" letter-spacing="0.6">SİNEMA MODU</text>
+    </g>
+
+    <!-- Footer Tags -->
+    <text x="24" y="216" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="9.8" letter-spacing="0.2">WebGL2 Shaders  ·  ASCII Synthesis  ·  Double-Bezel UI</text>
+  </g>
+
+  <!-- Double-Bezel Squircle Frame -->
+  <rect x="3" y="3" width="434" height="230" rx="20" fill="none" stroke="url(#silkBorder)" stroke-width="1.4"/>
+  <rect x="11" y="11" width="418" height="214" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+</svg>

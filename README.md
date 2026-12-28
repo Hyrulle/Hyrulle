@@ -1,88 +1,90 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=220&section=header&text=Hyrulle&fontSize=70&fontAlignY=38&desc=Systems%20Engineer%20%E2%80%A2%20Rust%20Architect%20%E2%80%A2%20Performance%20Maximalist&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
-
-  <br/>
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Rust+%26+Systems+Software+Architect;Ultra-Low+Resource+%26+Zero-Leak+Engines;Frameless+Squircle+Minimalism;Building+Next-Gen+Desktop+Technologies" alt="Typing SVG" />
+  <a href="https://hyrulle.com.tr">
+    <img src="./assets/hero-banner.svg" width="100%" alt="Hyrulle — Sistem Mimarisi, Etkileşimli 3D &amp; Harita Motorları, Evren Tasarımı" />
   </a>
 
   <br/>
-  <br/>
 
-  <p align="center">
-    <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" />
-    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-    <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <p>
+    <a href="https://hyrulle.com.tr"><strong>✦ İpek Kozmos (3D Stüdyo)</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://hyrulle.com.tr/map/"><strong>🗺️ On Ufuk Ötesi (Canlı Atlas)</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://hyrulle.com.tr/map/kulliyat.html"><strong>📜 Evren Külliyatı</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Hyrulle/on-ufuk-otesi-evren"><strong>📦 Evren &amp; Lore Deposu</strong></a>
   </p>
 </div>
 
-<br/>
+---
 
-### ⚡ About Me
+### ⚡ Hakkımda
+
+Yalınlık ile yüksek performansı aynı çizgide buluşturan bir yazılım zanaatkârıyım. Çalışmalarım iki uçta yoğunlaşıyor: çekirdekte **sıfır sızıntılı yerel sistemler** (`Rust`, `C++`, `Win32`, proaktif bellek yönetimi ve tek süreçli masaüstü motorları), yüzeyde ise **60 FPS etkileşimli görsel dünyalar** (özel karo akışlı kartografya motorları, WebGL2 prosedürel sanat stüdyoları ve derin kurgusal evren tasarımı).
+
+Hazır ağır şablonların ve şişkin bağımlılıkların arkasından gitmek yerine, ihtiyacım olan mimariyi doğrudan donanıma yakın kurmayı ve görünmeyen her detayı — bellek ayak izinden `cubic-bezier` mikro geçişlere kadar — özenle işlemeyi tercih ederim.
 
 ```rust
-struct Engineer {
+struct Craftsman {
     name: &'static str,
     focus: &'static str,
     core_values: [&'static str; 3],
     motto: &'static str,
 }
 
-const HYRULLE: Engineer = Engineer {
+const HYRULLE: Craftsman = Craftsman {
     name: "Hyrulle",
-    focus: "Low-level Systems, Native Windows Subsystems & Memory Governance",
+    focus: "Native Systems, 60 FPS Visual Engines & Procedural Worldbuilding",
     core_values: [
-        "Zero memory leaks",
-        "Raw hardware acceleration",
-        "Minimalist & squircle aesthetics",
+        "Sıfır bellek sızıntısı",
+        "60 FPS prosedürel görsel motorlar",
+        "Squircle & çift-çerçeve minimalizm",
     ],
-    motto: "Why use 500 MB of RAM when 15 MB is enough?",
+    motto: "500 MB yerine 15 MB yetiyorsa fazlası israftır.",
 };
 ```
 
-- 🔭 **Current Focus:** High-performance standalone desktop engines, native Win32 window orchestrators, and in-process dual-engine architectures.
-- ⚙️ **Specialties:** Proactive memory governors, zero-process-tree architectures, hardware GPU rasterization, and encrypted data vaults (DPAPI).
-- 🎨 **Design Ethos:** Apple-level squircle ergonomics, smooth cubic-bezier transitions, zero harsh right angles.
+---
+
+### ◈ Öne Çıkan Canlı Deneyimler
+
+<p align="center">
+  <a href="https://hyrulle.com.tr/map/"><img src="./assets/card-on-ufuk-otesi.svg" width="48.5%" alt="On Ufuk Ötesi — Canlı Dünya Atlası" /></a>&nbsp;&nbsp;<a href="https://hyrulle.com.tr/"><img src="./assets/card-ipek-kozmos.svg" width="48.5%" alt="İpek Kozmos — 3D WebGL2 &amp; ASCII Sanat Stüdyosu" /></a>
+</p>
+
+<p align="center">
+  <sub>
+    <a href="https://hyrulle.com.tr/map/">Canlı Haritayı Aç ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://hyrulle.com.tr/map/kulliyat.html">Evren Külliyatı ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/Hyrulle/on-ufuk-otesi-evren">GitHub Kaynak &amp; Lore Köprüsü ↗</a>
+    &nbsp;·&nbsp;
+    <a href="https://hyrulle.com.tr/">İpek Kozmos 3D Stüdyo ↗</a>
+  </sub>
+</p>
 
 ---
 
-### 🛠️ Tech Stack & Capabilities
+### 🛠️ Mühendislik Disiplini & Teknoloji Cephaneliği
 
-<div align="center">
+<p align="center">
+  <img src="./assets/bento-craft.svg" width="100%" alt="Hyrulle Mühendislik Sütunları ve Teknoloji Yığını" />
+</p>
 
-| Domain | Technologies & Frameworks |
-|---|---|
-| **Core Languages** | `Rust` `C++` `C` `TypeScript` `Python` `Assembly` |
-| **Native & Systems** | `Win32 API` `Windows Runtime` `IPC` `Multi-Threading` `EmptyWorkingSet` |
-| **Web & Engines** | `Chromium / WebView2` `Trident / ActiveX` `WebKit` `Node.js` |
-| **Tooling & Ops** | `Cargo` `Git` `GitHub Actions (CI/CD)` `PowerShell` `MSVC` |
-
-</div>
+<details>
+<summary><strong>🔍 Mimari Notlar &amp; Odak Alanları (Genişlet)</strong></summary>
 
 <br/>
 
----
+- **Yerel Masaüstü & Bellek Yönetimi:** `Win32 API` pencere orkestrasyonu, gömülü çift-motor (`WebView2` / yerel çekirdek) mimarileri, `DPAPI` şifreli yerel veri kasaları, `EmptyWorkingSet` temelli proaktif bellek yönetimi ve sıfır süreç ağacı şişkinliği.
+- **Etkileşimli Kartografya & Grafik:** Yalnızca görünür bölgeyi indiren çok katmanlı karo akışı (`1 cm : 10 m` ölçek), **Ufuk Sisi** katmanı ve 2 noktalı mesafe/yolculuk cetveli; **WebGL2** üzerinde gerçek zamanlı İpek, Hibrid, Kaligrafi ve ASCII sahne sentezi.
+- **Tasarım Felsefesi:** Keskin dik açılar yerine squircle geometrisi, çift-çerçeveli *(double-bezel)* yüzer HUD adaları, sakin yüksek kontrastlı paletler ve akıcı `cubic-bezier` mikro etkileşimler.
 
-### 📊 GitHub Activity & Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hyrulle&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hyrulle&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" height="165" />
-</div>
+</details>
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hyrulle&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8" width="400" />
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=100&section=footer" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/footer-banner.svg" width="100%" alt="Hyrulle — Zanaat, görünmeyen detaylarda harcanan özenin toplamıdır." />
+</p>
